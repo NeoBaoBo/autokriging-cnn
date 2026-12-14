@@ -1,0 +1,21 @@
+﻿orebody,element,source,nugget,total_sill,range_major,bearing,dip,tilt,semi_major_factor,minor_factor,structure_1,structure_2
+Cu-110,Cu,CNN (retrained),0.003778,0.015591,239.5,171.2,2.5,15.7,1.129,1.844,,
+Cu-210,Cu,CNN (retrained),0.003875,0.017137,317.9,134.7,9.5,4.4,1.136,2.391,,
+Cu-310,Cu,CNN (retrained),0.002034,0.01309,285.8,169.3,3.3,2.21,1.179,1.874,,
+Cu-410,Cu,CNN (retrained),0.0056,0.026495,338.3,145.9,11.7,4.54,1.097,2.872,,
+Cu-510,Cu,CNN (retrained),0.005932,0.030614,276.1,175.4,6.6,-1.87,1.381,1.972,,
+Mo-1110,Mo,CNN (retrained),8.8e-05,0.000365,281.4,176.2,4.1,7.31,1.177,1.855,,
+Mo-1210,Mo,CNN (retrained),5.1e-05,0.000307,329.1,168.6,5.7,10.13,1.231,2.132,,
+Mo-1310,Mo,CNN (retrained),0.00024,0.001001,286.1,170.7,4.4,-0.74,1.145,1.774,,
+Mo-1410,Mo,CNN (retrained),0.000275,0.000773,293.8,107.0,0.8,7.55,1.078,1.846,,
+Mo-1510,Mo,CNN (retrained),0.000393,0.001041,310.4,175.7,12.5,0.61,1.465,2.152,,
+Cu-110,Cu,expert (reserve model),0.003,0.0141,280.0,112.69,0.0,67.2,1.75,1.79,"range 30.0 m, c 0.006","range 280.0 m, c 0.005"
+Cu-210,Cu,expert (reserve model),0.0036,0.017,215.0,318.0,-60.0,29.57,1.02,1.04,"range 29.0 m, c 0.01","range 215.0 m, c 0.004"
+Cu-310,Cu,expert (reserve model),0.0008,0.0124,361.0,6.87,-48.72,60.03,1.22,2.29,"range 18.0 m, c 0.008","range 361.0 m, c 0.003"
+Cu-410,Cu,expert (reserve model),0.0052,0.0264,331.0,318.0,-70.0,60.04,2.22,2.75,"range 16.0 m, c 0.007","range 331.0 m, c 0.015"
+Cu-510,Cu,expert (reserve model),0.0052,0.0304,337.0,318.0,-70.0,30.07,1.83,2.57,"range 22.0 m, c 0.007","range 337.0 m, c 0.018"
+Mo-1110,Mo,expert (reserve model),0.0,0.0004,296.0,318.0,-70.0,-33.74,1.35,1.36,range 12.0 m,range 296.0 m
+Mo-1210,Mo,expert (reserve model),0.0,0.0003,281.0,318.0,-70.0,-75.05,1.47,1.01,range 20.0 m,range 281.0 m
+Mo-1310,Mo,expert (reserve model),0.0005,0.001,140.0,0.0,-60.0,-74.76,1.06,1.29,range 60.0 m,range 140.0 m
+Mo-1410,Mo,expert (reserve model),0.0001,0.0008,176.0,104.88,0.0,-59.81,1.93,1.94,range 16.0 m,range 176.0 m
+Mo-1510,Mo,expert (reserve model),0.0004,0.001,262.0,0.0,-40.0,-89.86,1.37,2.14,"range 262.0 m, c 0.001",single structure

@@ -154,11 +154,14 @@ def idw_interpolation_3d(drill_df, target_grid_shape, k=12, power=2.0):
     target_points = np.stack([X.ravel(), Y.ravel(), Z.ravel()], axis=1)
 
     tree = cKDTree(coords)
-    dists, idxs = tree.query(target_points, k=min(k, len(coords)))
+    k_eff = int(min(k, len(coords)))
+    dists, idxs = tree.query(target_points, k=k_eff)
 
-    if len(coords) == 1:
-        dists = dists[:, None]
-        idxs = idxs[:, None]
+    # cKDTree returns 1-D arrays when only one neighbour is requested; make them 2-D so that
+    # the weighted sums below work for k = 1 as well .
+    if k_eff == 1:
+        dists = np.asarray(dists)[:, None]
+        idxs = np.asarray(idxs)[:, None]
 
     dists = np.maximum(dists, 1e-6)
     weights = 1.0 / (dists ** power)

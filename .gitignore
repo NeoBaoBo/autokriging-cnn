@@ -9,9 +9,11 @@ __pycache__/
 .venv/
 venv/
 
-# Model checkpoints
-*.pth
+# Model checkpoints: the released weights under weights/ are tracked on purpose
 *.pt
+*.pth
+!weights/*.pth
+!weights/seeds/*.pth
 
 # IDE
 .vscode/

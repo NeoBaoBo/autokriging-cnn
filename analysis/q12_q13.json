@@ -1,0 +1,237 @@
+{
+ "paired": {
+  "NN (k=1)": {
+   "mean_pct": 27.362596276598783,
+   "median_pct": 25.00295239744192,
+   "p95_abs_pct": 62.314463556392575
+  },
+  "IDW k=4, p=2": {
+   "mean_pct": 18.54420584532145,
+   "median_pct": 16.36188823401628,
+   "p95_abs_pct": 41.567801567975984
+  },
+  "IDW k=8, p=2": {
+   "mean_pct": 8.477866479019127,
+   "median_pct": 7.712675761292879,
+   "p95_abs_pct": 18.81389333559472
+  },
+  "IDW k=12, p=2 (canonical)": {
+   "mean_pct": 0.0,
+   "median_pct": 0.0,
+   "p95_abs_pct": 0.0
+  },
+  "IDW k=24, p=2": {
+   "mean_pct": -8.996900340224636,
+   "median_pct": -5.575919936177,
+   "p95_abs_pct": 29.59131642272439
+  },
+  "IDW k=48, p=2": {
+   "mean_pct": -9.205490678457611,
+   "median_pct": -5.011390680000324,
+   "p95_abs_pct": 34.84606124456911
+  },
+  "IDW k=12, p=1": {
+   "mean_pct": -1.0652966211211268,
+   "median_pct": -0.88150216975998,
+   "p95_abs_pct": 2.9161799590651345
+  },
+  "IDW k=12, p=3": {
+   "mean_pct": 1.0390118187975976,
+   "median_pct": 0.95884369556685,
+   "p95_abs_pct": 2.609168259717681
+  },
+  "IDW k=12, p=0.5": {
+   "mean_pct": -1.5439213133265248,
+   "median_pct": -1.2606671666613951,
+   "p95_abs_pct": 4.267337584117143
+  }
+ },
+ "layout_shift": {
+  "NN (k=1)": {
+   "mean_pct": -20.78004345167497,
+   "median_pct": -20.40290530894202
+  },
+  "IDW k=4, p=2": {
+   "mean_pct": -18.86881280699194,
+   "median_pct": -19.690500697703285
+  },
+  "IDW k=8, p=2": {
+   "mean_pct": -15.864803602144645,
+   "median_pct": -15.894148334334451
+  },
+  "IDW k=12, p=2 (canonical)": {
+   "mean_pct": -13.612946561315123,
+   "median_pct": -9.41291404413597
+  },
+  "IDW k=24, p=2": {
+   "mean_pct": -9.566255128028098,
+   "median_pct": -2.743909659013473
+  },
+  "IDW k=48, p=2": {
+   "mean_pct": -9.419047238135034,
+   "median_pct": -2.025254890884555
+  },
+  "IDW k=12, p=1": {
+   "mean_pct": -13.400053309225243,
+   "median_pct": -8.982901622598009
+  },
+  "IDW k=12, p=3": {
+   "mean_pct": -13.78148860468587,
+   "median_pct": -10.68315463109421
+  },
+  "IDW k=12, p=0.5": {
+   "mean_pct": -13.274412725499573,
+   "median_pct": -8.619894291768901
+  }
+ },
+ "bootstrap": {
+  "smooth_layout_diff_pp": {
+   "mean_pp": 2.0228524773691663,
+   "ci95_pp": [
+    -1.0184207912603798,
+    5.190334486913541
+   ]
+  },
+  "smooth_layout_p": 0.8460264972189405
+ },
+ "q13": {
+  "real": [
+   {
+    "orebody": "Cu-110",
+    "element": "Cu",
+    "n": 13509,
+    "holes": 99,
+    "length_m": 27003.96,
+    "grade_mean": 0.16487958398104965,
+    "nugget_fraction": 0.24231928676800718,
+    "semi_major_factor": 1.75,
+    "minor_factor": 1.79
+   },
+   {
+    "orebody": "Cu-210",
+    "element": "Cu",
+    "n": 3561,
+    "holes": 34,
+    "length_m": 7118.51,
+    "grade_mean": 0.19452010671159783,
+    "nugget_fraction": 0.22611892396568828,
+    "semi_major_factor": 1.02,
+    "minor_factor": 1.04
+   },
+   {
+    "orebody": "Cu-310",
+    "element": "Cu",
+    "n": 6266,
+    "holes": 57,
+    "length_m": 12526.7,
+    "grade_mean": 0.16876583147143315,
+    "nugget_fraction": 0.15538579067990832,
+    "semi_major_factor": 1.22,
+    "minor_factor": 2.29
+   },
+   {
+    "orebody": "Cu-410",
+    "element": "Cu",
+    "n": 5209,
+    "holes": 71,
+    "length_m": 10410.060000000001,
+    "grade_mean": 0.21475859090036475,
+    "nugget_fraction": 0.21136063408190223,
+    "semi_major_factor": 2.22,
+    "minor_factor": 2.75
+   },
+   {
+    "orebody": "Cu-510",
+    "element": "Cu",
+    "n": 3964,
+    "holes": 54,
+    "length_m": 7921.370000000001,
+    "grade_mean": 0.23148615035317857,
+    "nugget_fraction": 0.19376755732671327,
+    "semi_major_factor": 1.8300000000000003,
+    "minor_factor": 2.57
+   },
+   {
+    "orebody": "Mo-1110",
+    "element": "Mo",
+    "n": 15124,
+    "holes": 86,
+    "length_m": 30234.910000000003,
+    "grade_mean": 0.024097057656704574,
+    "nugget_fraction": 0.2410958904109589,
+    "semi_major_factor": 1.35,
+    "minor_factor": 1.36
+   },
+   {
+    "orebody": "Mo-1210",
+    "element": "Mo",
+    "n": 4266,
+    "holes": 35,
+    "length_m": 8528.650000000001,
+    "grade_mean": 0.02549798406000938,
+    "nugget_fraction": 0.16612377850162868,
+    "semi_major_factor": 1.47,
+    "minor_factor": 1.01
+   },
+   {
+    "orebody": "Mo-1310",
+    "element": "Mo",
+    "n": 8819,
+    "holes": 69,
+    "length_m": 17626.21,
+    "grade_mean": 0.03652715727406734,
+    "nugget_fraction": 0.23976023976023977,
+    "semi_major_factor": 1.06,
+    "minor_factor": 1.29
+   },
+   {
+    "orebody": "Mo-1410",
+    "element": "Mo",
+    "n": 6113,
+    "holes": 65,
+    "length_m": 12217.060000000001,
+    "grade_mean": 0.032888908882708984,
+    "nugget_fraction": 0.35575679172056923,
+    "semi_major_factor": 1.9299999999999997,
+    "minor_factor": 1.9399999999999997
+   },
+   {
+    "orebody": "Mo-1510",
+    "element": "Mo",
+    "n": 3832,
+    "holes": 47,
+    "length_m": 7659.54,
+    "grade_mean": 0.03419697286012526,
+    "nugget_fraction": 0.37752161383285304,
+    "semi_major_factor": 1.37,
+    "minor_factor": 2.14
+   }
+  ],
+  "synthetic": {
+   "hole_spacing_m": 32.0,
+   "sample_interval_m": 1.0,
+   "missing_rate": 0.05,
+   "depth_ratio": [
+    0.7,
+    0.8
+   ],
+   "nugget_fraction": 0.08,
+   "minor_major_ratio": [
+    0.6,
+    1.0
+   ],
+   "vertical_major_ratio": [
+    0.4,
+    1.0
+   ],
+   "sill": [
+    0.3,
+    1.0
+   ],
+   "major_range_m": [
+    50.0,
+    100.0
+   ]
+  }
+ }
+}

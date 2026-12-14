@@ -1,0 +1,17 @@
+{
+  "model_type": "Spherical",
+  "sill": 0.5852789202114146,
+  "nugget": 0.04682231361691317,
+  "range": 79.72092083908592,
+  "major": 79.72092083908592,
+  "minor": 73.8977032554164,
+  "vertical": 46.671799968955035,
+  "azimuth": 289.6768444906854,
+  "dip": -18.34135753344522,
+  "plunge": 17.884939632512392,
+  "hole_spacing_xy": 32.0,
+  "sample_interval_z": 1.0,
+  "missing_rate": 0.05,
+  "depth_ratio": 0.8,
+  "n_samples": 45465
+}

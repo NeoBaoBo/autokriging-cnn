@@ -1,0 +1,9 @@
+{
+  "grid": "smooth",
+  "n_train": 637,
+  "n_val": 113,
+  "epochs": 300,
+  "best_val": 138.23580932617188,
+  "best_epoch": 175,
+  "minutes": 0.7282000263532002
+}

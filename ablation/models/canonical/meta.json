@@ -1,0 +1,9 @@
+{
+  "grid": "canonical",
+  "n_train": 637,
+  "n_val": 113,
+  "epochs": 300,
+  "best_val": 128.22149658203125,
+  "best_epoch": 45,
+  "minutes": 0.7255317250887553
+}
